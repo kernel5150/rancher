@@ -1,0 +1,4 @@
+defaultNamespace: nginx-demo
+
+kustomize:
+  dir: ./manifests
